@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "username": "Diksha",
+    "email": "diksha@gmail.com",
+    "password": "123456",
+    "bio": "Computer Science Student",
+    "followers": [],
+    "following": []
+  },
+  {
+    "id": 2,
+    "username": "Guest",
+    "email": "guest@gmail.com",
+    "password": "123456",
+    "bio": "Test User",
+    "followers": [],
+    "following": []
+  }
+]

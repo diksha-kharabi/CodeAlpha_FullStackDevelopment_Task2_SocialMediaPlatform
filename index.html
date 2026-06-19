@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Social Media App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌐 SocialConnect</h1>
+    </header>
+
+    <div class="profile-section">
+    <h2>User Profile</h2>
+
+    <input
+        type="text"
+        id="profileUsername"
+        placeholder="Enter Username">
+
+    <button onclick="loadProfile()">
+        View Profile
+    </button>
+
+    <div id="profile"></div>
+</div>
+
+    <div class="container">
+
+        <div class="create-post">
+            <h2>Create Post</h2>
+            <input type="text" id="username" placeholder="Username">
+            <textarea id="content" placeholder="What's on your mind?"></textarea>
+            <button onclick="createPost()">Post</button>
+        </div>
+
+        <div id="posts"></div>
+
+        <div class="follow-user">
+    <h2>Follow User</h2>
+
+    <input
+        type="text"
+        id="follower"
+        placeholder="Your Username">
+
+    <input
+        type="text"
+        id="following"
+        placeholder="Username to Follow">
+
+    <button onclick="followUser()">
+        Follow
+    </button>
+</div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
